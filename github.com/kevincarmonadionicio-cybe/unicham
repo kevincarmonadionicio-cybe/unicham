@@ -1,0 +1,4 @@
+sonar.projectKey=kevincarmonadionicio-cybe_unicham
+sonar.organization=kevincarmonadionicio-cybe
+sonar.sources=.
+sonar.sourceEncoding=UTF-8
